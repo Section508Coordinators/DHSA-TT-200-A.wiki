@@ -4,4 +4,4 @@ This wiki will serve mostly as a response to frequently asked questions about th
 
 ## Current wiki resources
 * [Frequently Asked Questions]() - this set of documents provides answers to some of the most frequently asked questions about the Trusted Tester Training content. 
-* [Known Issues]() - this document lists the issues (bugs, typos, errant content) that we are already aware of and working to fix. To report a new issue, [click here](https://github.com/Section508Coordinators/DHSA-TT-200-A/issues/new?labels=studentissue).
+* [Known Issues](Known-Issues) - this document lists the issues (bugs, typos, errant content) that we are already aware of and working to fix. To report a new issue, [click here](https://github.com/Section508Coordinators/DHSA-TT-200-A/issues/new?labels=studentissue).
