@@ -21,5 +21,5 @@
 ### Topic 17 Incremental (on "About" page)
 * 17.B Audio Description - The scoring for AD may be incorrect. 
 
-### Topic 17 Incremental (on "About" page)
+### Topic 18 Incremental (on "About" page)
 * 18.A Resize text – Transcript window is not supposed to be resizable for failure of 18.A, but it can be resized in Edge and Chrome.
