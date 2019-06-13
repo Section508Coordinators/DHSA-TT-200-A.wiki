@@ -12,11 +12,11 @@
 * 5.A (3.3.2-input-instructions) was split into two tests – 5.A (3.3.2-label-provided testing for presence of visual label, without evaluating accuracy or completeness) and 5.B (2.4.6 –label-descriptive, for accuracy and completeness of visual labels). Old 5.B becomes 5.C and so on. Check which version of the answer form is presented to answer this correctly.
 * 5.F Error Identification - Incremental may score as FAIL although the error messages appears to be sufficient.
 
-### Topic 14 Incremental (on "Data" page)
-* 14.B Tables – headers with `<th>` but no scope markup should be PASS, but are scored as FAIL in the incremental. 
-
 ### Topic 7 Incremental (on "Data" page)
 * Icons e.g. for audio player are not visible in IE11 (but you shouldn’t be using IE11 anyway).
+
+### Topic 14 Incremental (on "Data" page)
+* 14.B Tables – headers with `<th>` but no scope markup should be PASS, but are scored as FAIL in the incremental. 
 
 ### Topic 17 Incremental (on "About" page)
 * 17.B Audio Description - The scoring for AD may be incorrect. 
