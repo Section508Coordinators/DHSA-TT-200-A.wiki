@@ -7,3 +7,5 @@ I have said Pass for all of my tries because I have tabbed through the entire pa
 I’m not sure if there is another element I’m missing since there is a video on screen that I cannot see.   Any help would be appreciated.  I’m not sure if I’m not understanding what I’m looking for or if this is a bug.
 
 Kathy Jenkins
+I was able to move past the exam.  Not sure how or why, you may want to look at my exams if possible to determine if it was me or a bug.
+
