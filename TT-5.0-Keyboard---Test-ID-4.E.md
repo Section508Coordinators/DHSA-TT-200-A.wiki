@@ -1,0 +1,9 @@
+I’m having issues with the Keyboard Access and Focus Incremental Exam – 
+
+I keep failing for 1 item that is 4.E  In every attempt I have made I have not found a single item that initiates an unexpected change of context
+
+I have said Pass for all of my tries because I have tabbed through the entire page and when an element receives focus, there isn’t any unexpected change of context, no new window has been launched and even where content is revealed such as “Get Super-Certified (Selecting this will expand additional details below)” if I check the box  the focus stays until I move it to the revealed content and when I select “Get Captcha” the focus also remained on the button “Get Captcha” until I moved it?
+
+I’m not sure if there is another element I’m missing since there is a video on screen that I cannot see.   Any help would be appreciated.  I’m not sure if I’m not understanding what I’m looking for or if this is a bug.
+
+Kathy Jenkins
