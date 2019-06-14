@@ -1,4 +1,4 @@
-## Known issues in the Incremental Practical Exams
+## Known Issues in the Incremental Practical Exams
 
 ### All Incrementals
 * Outdated language on Page 1 of the Incremental directs users: "Do NOT test COTS plug-ins. The test results of COTS plug-ins are not reported here. In the new window that opens after you select Test This Page, press F12 to open the Developer Tools toolbar in Internet Explorer (IE). In IE 9, set "Browser Mode: IE9" and "Document Mode: IE9 Standards" to disable Compatibility View." This language will be updated.
