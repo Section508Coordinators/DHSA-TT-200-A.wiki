@@ -12,4 +12,5 @@ Test ID	2.1.2-no-keyboard-trap 4.C
 
 "A website lists banking information and recent transactions. Below, ANDI tab order shows that no elements are in the keyboard tab order, and no items can be accessed using a keyboard. (The links can be accessed using a pointing device, such as a mouse.) This Test Condition only applies to elements that receive keyboard focus. This is DNA for 2.1.2-no-keyboard-trap because there are no elements that receive keyboard focus."
 
+ANSWER: The example shows that 4.C 2.1.2-no-keyboard-trap is DNA because none of the interactive elements on the page can be accessed by the keyboard and so keyboard users will not become trapped. This page would also have **FAILED** 4.A 2.1.1-keyboard-access since the interactive elements were only accessible using a pointing device.  
 
