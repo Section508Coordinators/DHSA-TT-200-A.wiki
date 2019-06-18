@@ -9,3 +9,4 @@ I’m not sure if there is another element I’m missing since there is a video 
 Kathy Jenkins
 I was able to move past the exam.  Not sure how or why, you may want to look at my exams if possible to determine if it was me or a bug.
 
+ANSWER: There was a firewall issue if you did not see the video. Work with your organization to try to resolve this issue. If you encounter this, try to open the page on your personal computer to perform the test. If that is not possible, contact the Accessibility Help Desk (accessibility@hq.dhs.gov) for assistance and to continue moving through the course.
