@@ -24,3 +24,7 @@ DNA links/buttons
 -	CC
 -	Enable/Disable updates (when they show)
 There are no structural tables or live regions to affect this test outcome. Could we please walk through it?
+
+ANSWER: Suggest you review all of topic 6.B in the course. The AD button on a media player is to provide an audio description of the video content. There is not an unexpected change of context when this button is selected. 
+_An example of an unexpected change of context: a page has a button labeled “Find a Zip Code” and when you select the button, a short message displays beneath the link about the history of the use of zip codes. This is not what you expected to see based on the button name and no zip code help is provided._ Be sure to walk through the test steps when you encounter something you think is unexpected when an interactive element is selected.
+ 
