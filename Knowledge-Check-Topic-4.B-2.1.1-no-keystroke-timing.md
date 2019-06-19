@@ -18,3 +18,5 @@ Regarding answer d: Answer “d” does not state whether the interactive functi
 Regarding answer a: Only keyboard accessible elements can be tested for Keystroke Timing, correct?
 
 Randall Romo
+
+ANSWER: You continue testing from 4.A, 2.1.1-keyboard-access where you determined whether functionality can be accessed and executed using the keyboard. You are continuing to test those elements that can be accessed and executed using the keyboard to determine if any specific timing is required to perform the function. Anything that was DNA or FAIL in 4.A would not be tested further in 4.B. Remember DNA means that the test condition does not apply to content on the page. FAILS means the test condition applies to elements on the page, but did NOT PASS the Evaluation criteria. Therefore, if a page has no interactive elements that are keyboard accessible, this text condition is DNA.
