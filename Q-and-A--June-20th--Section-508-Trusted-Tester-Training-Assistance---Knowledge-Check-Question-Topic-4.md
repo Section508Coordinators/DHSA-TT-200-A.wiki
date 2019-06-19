@@ -17,4 +17,4 @@ Regarding answer d: Answer “d” does not state whether the interactive functi
 
 Regarding answer a: Only keyboard accessible elements can be tested for Keystroke Timing, correct?
 
-Randall Romero
+Randall Romo
