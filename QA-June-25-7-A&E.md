@@ -15,3 +15,4 @@ o	When grouped with the “unlabeled” icon as inline text, the user doesn’t 
 The Workbalance logo was treated as a logo without alt text and it was grouped with the company icon (no “alt”) as inline image in 2 different cases.
 -	If the “logo” also has an “alt”, does that fail condition 7E, but pass 7A?
 -	When grouped with the “unlabeled” icon as inline text, the user doesn’t know what the site is about until they read the first paragraph. I think this is loss of meaning, but the test didn’t seem to agree. 
+Joyce Carschwab
