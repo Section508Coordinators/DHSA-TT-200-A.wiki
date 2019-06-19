@@ -15,6 +15,9 @@
 ### Topic 7 Incremental (on "Data" page)
 * Icons e.g. for audio player are not visible in IE11 (but you shouldn’t be using IE11 anyway).
 
+### Topic 12 Incremental (on "Data" page)
+* 12.D iframes - The iframe has a tabindex of -1, which *should* indicate that 12.D should be marked DNA, but results are scored as if the tabindex is greater than -1.
+
 ### Topic 14 Incremental (on "Data" page)
 * 14.B Tables – headers with `<th>` but no scope markup should be PASS, but are scored as FAIL in the incremental. 
 
