@@ -1,3 +1,4 @@
+Question posed for 10.B and 10.C 
 http://3.217.25.10/dhsv5/dhscourse/Lesson1/exams/web-incremental/testPages/page2_main.php?studentEmail=joyce.carrschwab@associates.ice.dhs.gov&SCOInstanceID=252&examId=10
 Several retakes referred to below
 Incremental Exam: Content Structure
@@ -21,3 +22,4 @@ If non-styled text is included in the header tag, is this a fail? In some genera
 
 
 Joyce CarrSchwab 
+
