@@ -21,5 +21,5 @@ Joyce CarrSchwab
 To answer your specific questions:
 1. Not all large text is necessarily a heading. Text that is obviously intended to be a heading would fail 10.B if it is just styled to look like a heading and is not programmatically identified as a heading OR if text is programmatically identified as a heading, but isn't functioning as a heading. Thus this test condition would not apply to large text that is not functioning as a heading nor programmed as a heading.
 2. There is no specific styling requirements for headings. As long as you can visually determine it is intended to be a heading and it is programmatically identified as a heading, it would meet the heading requirements for 10.B and 10.C.
-3. A developer would probably have to work hard to break a heading by having the visual text not match the programmatic heading. Normally the text within the <h> tag is what appears on the screen. But if it does not match, you would fail in in 10.B. 
+3. The <h> tag must match what is on the page, you would fail in in 10.B. 
 4. If some of the text is styled differently in the heading tag, this is not necessarily a problem. The visually apparent heading needs to match the programmatic heading to allow navigation without confusion.   
