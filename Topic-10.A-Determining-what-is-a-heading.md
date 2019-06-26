@@ -12,7 +12,7 @@ This test requires both conditions be met:
 
 Joyce CarrSchwab 
 
-ANSWERS: Headings can be used as navigational tools. One quick question to ask to help you identify headings is whether the text should be used for navigational purposes to help identify sections of content. Test content for 10.B and 10C first requires you identify headings on the page. 
+**ANSWERS:** Headings can be used as navigational tools. One quick question to ask to help you identify headings is whether the text should be used for navigational purposes to help identify sections of content. Test content for 10.B and 10C first requires you identify headings on the page. 
 * 10.A is a visual test to determine if the headings you observe describe the content beneath them. If you see large text that is acting as a heading, you would perform this test. All large or bold text on the page may not be acting as a heading.
 * 10.A, 2.4.6-heading-purpose requires you look at the content beneath each heading and determine if the heading adequately describes what is there.
 * 10.B, 1.3.1-heading-determinable uses the ANDI tool to determine if (1) the headings you tested in 10.A are programmatically identified as a heading and that (2) other text that you did not identify as a heading is not incorrectly programmatically identified as one. 
