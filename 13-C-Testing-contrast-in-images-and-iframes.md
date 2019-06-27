@@ -29,3 +29,7 @@ Also, the contrast for the header of the table under “Advantages of certificat
 Note: If I mark these 2 items as failures in the exam, they are not accepted as reasons to fail. Only the text under “Data” is accepted as a legitimate fail. 
 
 Joyce Carrschwab 
+
+**Answer**: iframes are not excluded from testing. Answer keys for the incremental test are being updated when those results were inadvertently left off.  When using the CCA on text in images, be sure to take a sample of each instance of text in different sizes, even if it looks like it is the same color. If you are using the CCA tool, be sure to pick a pixel on the text that offers the **most **contrast. 
+TRICK: You may use the arrow keys to move the pixel once you click in a text area. 
+NOTE: There are minor differences in how browsers render colors. The advantages of ANDI is that it uses the hex value programmed for the text and background.
