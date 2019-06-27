@@ -1,13 +1,9 @@
-I have another question for the 2-4pm Q&A session.
-
+I have 2 questions 
+**Question 1**
 Regarding 5.D 3.2.2-on-input
 https://training.section508testing.net/mod/book/view.php?id=1232&chapterid=2761
 
-What about the cases where upon successful completion of a field, the cursor moves to the subsequent form field?  This occurs for only select fields in the form, not all.  And there is no instructions on the page that this will occur.
-
-Common examples:
-Three separate, consecutive SSN number fields 
-Three separate, consecutive telephone number fields 
+How should we consider 3.2.2-on-input for cases where upon successful completion of a field, the cursor moves to the subsequent form field?  This commonly occurs for only select fields in the form, such as for three separate, consecutive SSN number or telephone fields.
 
 I think this is ok because it is not a major change in context, but…
 
@@ -21,12 +17,17 @@ No
 2.	The control is clearly intended to initiate a change in context when activated
 No indication
 
-Thanks,
-Randall Romo
-Test Lead, Digital Innovation & Development – HQ Section
-DHS/USCIS/MGMT/OIT/SDD/DID(it) 
-c (202) 558-8403
+**Answer**: 
+The behavior you describe would be intended and is not a change of context. Examples of unexpected changes of context include:
+•	An unrelated web page displays after exiting an input field.
+•	A new window is launched after a checkbox is selected.
+•	The size of the screen changes after entering text in a detail box.
+An unexpected change of context can cause significant confusion for users.
+Review the definitions of change of content vs. change of context in the How to Test Section.
+https://training.section508testing.net/mod/book/view.php?id=1232&chapterid=2764
 
+
+**Question 2**
 Could we discuss Topic 6 5.D Forms (Error Identification) where upon form submission and error textual error cues are presented after form fields?
 
 I don’t think simple text after the form field is conformant because it will not be accessible to AT until after the user navigates past the form.  AT users should have the error information presented to them and not have to search past the form to find it.  
